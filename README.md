@@ -1,6 +1,6 @@
 # Wedding Photo Selector 📸
 
-A robust, full-screen Python application designed for rapidly selecting photos from large collections. It features session recovery, image rotation, and safe export tools, making it perfect for culling wedding or event photos.
+A robust, full-screen Python application designed for rapidly selecting photos from large collections. It features session recovery, image rotation, and a modern, distraction-free UI.
 
 ## 🚀 Key Features
 
@@ -8,30 +8,32 @@ A robust, full-screen Python application designed for rapidly selecting photos f
 *   **↩️ Image Rotation:** 
     *   **Auto-Fix:** Automatically corrects orientation for phone photos using EXIF data.
     *   **Manual Rotate:** Press `R` to rotate any image 90° instantly.
-*   **📂 recursive Scanning:** Finds all `.jpg`, `.jpeg`, and `.png` images in the folder and subfolders.
-*   **🖥️ Distraction-Free:** Full-screen interface with a black background.
-*   **⚙️ Smart Dashboard:** Press `Esc` to access a menu overlay to:
+*   **🖥️ Modern UI:** 
+    *   **Floating Badges:** Clean, semi-transparent status counters (Top Left) and selection indicators (Top Right).
+    *   **Maximized View:** No persistent bars; photos take up the full screen.
+    *   **Info Button:** Click the yellow **`i`** icon (Bottom Left) to view shortcuts.
+*   **⚙️ Smart Dashboard:** Press `Esc` to access a styled menu:
     *   **Save & Exit:** Securely save your progress.
     *   **Resume:** Go back to viewing.
-    *   **Start Fresh:** Reset all progress and start over.
+    *   **Start Fresh:** Reset all progress.
     *   **Export:** Copy or Move selected files in the background without freezing the app.
-*   **📊 Live Feedback:**
-    *   Visual Green Tick (✔) on selected photos.
-    *   Counter for "Image X of Y" and "Selected: Z".
 
 ## 🎮 Controls
 
-| Key | Action |
+| Key/Action | Function |
 | :--- | :--- |
 | **Space** | Toggle Selection (Select/Deselect) |
 | **Right Arrow** | Next Image |
 | **Left Arrow** | Previous Image |
 | **R** | Rotate Image 90° Clockwise |
 | **Esc** | Open **Menu Dashboard** |
+| **Click 'i'** | Toggle Help/Shortcuts Popup |
 
 ## 🛠️ Installation & Usage
 
-1.  **Install Python** (if not already installed).
+1.  **Install Python (3.10 or newer):**
+    *   Download from the official site: [python.org/downloads](https://www.python.org/downloads/)
+    *   *Important:* During installation, check the box that says **"Add Python to PATH"**.
 2.  **Install Dependencies:**
     ```bash
     pip install Pillow openpyxl
@@ -42,8 +44,11 @@ A robust, full-screen Python application designed for rapidly selecting photos f
     python photo_selector.py
     ```
 
-## � Output
+## 📂 Output
 
 *   **Selected Files:** Exported to a folder named `Selected_Photos_Output`.
 *   **Excel Report:** A list of all selected files is saved to `selected_photos.xlsx`.
-*   **Session File:** A `session.json` file tracks your progress (can be deleted to reset manually).
+*   **Session File:** A `session.json` file tracks your progress.
+
+---
+*Made by Ravi Kumar | © 2026*
